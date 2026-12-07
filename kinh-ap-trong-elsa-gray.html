@@ -81,4 +81,4 @@ $("#cb").innerHTML='<p id="rs"><strong>⏳ Đang gửi đơn hàng, vui lòng kh
 var a=pend();a.push(o);setPend(a);cart=[];save();try{localStorage.setItem(LK,String(Date.now()+180000))}catch(x){}
 post(o).then(function(){done(id);$("#rs").innerHTML="<strong>✓ Đã gửi đơn hàng thành công!</strong><br>VK Luxury Lens Store sẽ liên hệ xác nhận sớm. Đơn đã khóa, không thể chỉnh sửa hoặc thu hồi. Cần hỗ trợ, gọi 0977 434 880."}).catch(function(){$("#rs").innerHTML="<strong>Đơn đã được ghi nhận và khóa.</strong><br>Hệ thống sẽ tự gửi lại ngay khi có kết nối, bạn không cần đặt lại. Cần gấp, gọi 0977 434 880."})});
 window.addEventListener("online",function(){flush()});flush();
-save();</script></body></html>
+save();</script><script src="/lang.js?v=1" defer></script></body></html>
