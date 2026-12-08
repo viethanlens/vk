@@ -110,7 +110,7 @@ h1,h2,h3{line-height:1.25;text-wrap:balance;margin:0}
 @media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 .card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.2s;min-width:0}
 .card:hover{box-shadow:0 14px 34px rgba(24,32,44,.10);transform:translateY(-2px)}
-.card .im{position:relative;display:block;aspect-ratio:1;background:var(--mist);overflow:hidden}
+.card .im{position:relative;display:block;aspect-ratio:720/833;background:var(--mist);overflow:hidden}
 .card .im img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .card:hover .im img{transform:scale(1.04)}
 .tag{position:absolute;top:10px;right:10px;background:var(--sale);color:#fff;font:700 12px/1 var(--f-body);padding:6px 8px;border-radius:6px}
